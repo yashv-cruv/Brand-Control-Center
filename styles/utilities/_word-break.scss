@@ -1,0 +1,15 @@
+$utilities: map-merge(
+	$utilities,
+	(
+		'word-break': (
+			property: word-break,
+			class: wb,
+			values: (
+				normal: normal,
+				break-all: break-all,
+				keep-all: keep-all,
+				break-word: break-word,
+			),
+		),
+	)
+);

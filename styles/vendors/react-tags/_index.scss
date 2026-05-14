@@ -1,0 +1,346 @@
+.react-tags {
+	position: relative;
+	padding: 10px 12px; // 14px 10px
+	border: 1px solid $gray-100;
+	border-radius: 12px;
+	background: $gray-100;
+	margin: 10px 0px;
+	// box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.08) inset;
+	min-height: 100px;
+
+	&__tag {
+		border: none;
+		background: transparent;
+	}
+	&.is-disabled {
+		cursor: default;
+		pointer-events: none;
+
+		&.is-active {
+			color: initial;
+			background-color: $gray-100;
+			border-color: $gray-100;
+			outline: none;
+			box-shadow: none;
+		}
+	}
+
+	&:not(.is-disabled).is-active {
+		color: var(--bs-body-color);
+		background-color: var(--bs-gray-100);
+		border-color: #a6b4fd;
+		outline: 0;
+		box-shadow:
+			var(--bs-box-shadow-inset),
+			0 0 0 0.25rem rgba(77, 105, 250, 0.25);
+	}
+}
+
+.react-tags.is-focused {
+	border-color: #b1b1b1;
+}
+
+.react-tags__list {
+	display: inline;
+	padding: 0px;
+}
+
+.react-tags__list-item {
+	margin: 0px 6px 6px 0px;
+	display: inline-block;
+	box-sizing: border-box;
+	// margin-right: 8px;
+
+	/* match the font styles */
+	font-size: inherit;
+	line-height: inherit;
+}
+
+.react-tags__list-item:hover,
+.react-tags__list-item:focus {
+	border-color: #b1b1b1;
+}
+
+.react-tags__combobox {
+	display: inline-block;
+
+	/* match tag layout */
+	margin: 0px;
+	padding: 0px;
+
+	/* prevent autoresize overflowing the container */
+	max-width: 100%;
+}
+
+.react-tags__listbox {
+	border: 1px solid var(--bs-gray-300);
+	background: var(--bs-white);
+	border-radius: 12px;
+	padding: 10px;
+	z-index: 1;
+}
+
+@media screen and (min-width: 30em) {
+	.react-tags__combobox {
+		/* this will become the offsetParent for suggestions */
+		position: relative;
+	}
+}
+
+.react-tags__combobox-input {
+	/* prevent autoresize overflowing the container */
+	max-width: 100%;
+
+	/* remove styles and layout from this element */
+	margin: 0;
+	padding: 0;
+	border: 0;
+	outline: none;
+
+	/* match the font styles */
+	font-size: inherit;
+	line-height: inherit;
+
+	// Extra
+	background-color: transparent;
+}
+
+.react-tags__combobox-input::-ms-clear {
+	display: none;
+}
+
+.react-tags__listbox {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	width: 100%;
+}
+
+@media screen and (min-width: 30em) {
+	.react-tags__listbox {
+		width: 200px;
+		max-height: 250px;
+		overflow-y: auto;
+	}
+}
+
+.react-tags__listbox-option {
+	margin: 4px -1px;
+	padding: 0;
+	list-style: none;
+	background: white;
+}
+
+.react-tags__listbox-option {
+	padding: 8px 8px;
+	border-radius: 4px;
+}
+
+.react-tags__listbox-option mark {
+	background: none;
+	font-weight: 600;
+	padding: 0px;
+}
+
+.react-tags__listbox-option {
+	&:hover {
+		cursor: pointer;
+		background: var(--bs-blue-200);
+	}
+}
+
+.react-tags__listbox-option.is-active {
+	background: var(--bs-blue-200);
+}
+
+// While data fetching
+.react-tags__listbox-option.is-active[aria-disabled='true'] {
+	background: white;
+	cursor: default;
+}
+
+.react-tags__listbox-option.is-disabled {
+	opacity: 0.5;
+	cursor: auto;
+}
+
+.react-tags__combobox input[aria-invalid='true'] {
+	border: 1px solid red;
+}
+
+// * Hide listbox on change for email & phone
+.react-tag-hide-listbox {
+	.react-tags__listbox {
+		display: none;
+	}
+}
+
+.react-tagsinput {
+	background-color: var(--bs-gray-100);
+	border: 1px solid var(--bs-gray-100);
+	overflow: hidden;
+	padding-left: 10px;
+	padding-top: 7px;
+	box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.075);
+	border-radius: 5px;
+
+	&-tag {
+		background-color: var(--bs-blue-200);
+		color: var(--bs-gray-800);
+		font-weight: 500;
+		font-size: 12px;
+		border-radius: 50px;
+		display: inline-flex;
+		margin-bottom: 5px;
+		margin-right: 5px;
+		padding: 5px 24px 5px 8px;
+		position: relative;
+		height: auto;
+		line-height: 10px;
+		align-items: center;
+		word-break: break-all;
+
+		a {
+			&::before {
+				content: ' ';
+				position: absolute;
+				right: 6px;
+				top: 50%;
+				// bottom: 0px;
+				width: 14px;
+				height: 14px;
+				background: url(../../../assets/icons/close-dark-gray.svg); /* Check this URL */
+				margin-top: -9px;
+			}
+		}
+
+		&.no-remove {
+			padding-right: 8px;
+		}
+	}
+
+	&-remove {
+		cursor: pointer;
+		font-weight: lighter;
+		font-size: 23px;
+		line-height: 0;
+		text-decoration: none;
+	}
+
+	&-input {
+		background: transparent;
+		border: 0;
+		color: #777;
+		font-family: sans-serif;
+		font-size: 13px;
+		font-weight: 400;
+		margin-bottom: 6px;
+		margin-top: 1px;
+		outline: none;
+		padding: 5px;
+		width: 100%;
+	}
+}
+
+.add-brands {
+	.react-tagsinput {
+		padding-bottom: 7px;
+		border-radius: 12px;
+	}
+}
+
+.react-tagsinput-textarea {
+	.react-tagsinput {
+		min-height: 75px;
+		border-radius: 1rem;
+	}
+	.error {
+		.react-tagsinput {
+			border-color: var(--bs-danger);
+		}
+	}
+	&.disabled {
+		.react-tagsinput {
+			background-color: var(--bs-gray-200);
+		}
+	}
+	&.disabled {
+		.react-tagsinput {
+			background-color: var(--bs-gray-200);
+		}
+	}
+}
+
+.topics-keywords {
+	&.disabled {
+		.react-tagsinput {
+			background-color: var(--bs-gray-200);
+		}
+	}
+	.react-tagsinput {
+		padding: 0.5rem 1rem;
+		border-radius: 1rem;
+		&--focused {
+			color: var(--bs-body-color);
+			background-color: var(--bs-gray-100);
+			border-color: #a6b4fd;
+			outline: 0;
+			box-shadow:
+				var(--bs-box-shadow-inset),
+				0 0 0 0.25rem rgba(77, 105, 250, 0.25);
+		}
+		&-tag {
+			background-color: var(--bs-light);;
+			font-weight: 500;
+			line-height: 12px;
+			height: auto;
+		}
+	}
+
+	&.is-invalid {
+		.react-tagsinput {
+			border-color: var(--bs-form-invalid-border-color);
+			box-shadow: 0 0 0 0.25rem rgba(var(--bs-danger-rgb), 0.25);
+		}
+	}
+}
+
+.react-tagsinput {
+	&-input {
+		padding: 0px;
+		margin: 0px;
+		color: var(--bs-body-color);
+		&::placeholder {
+			color: var(--bs-gray-500);
+			font-weight: 500;
+			font-family: var(--bs-body-font-family);
+		}
+		/* For WebKit browsers */
+		input::-webkit-input-placeholder {
+			color: var(--bs-gray-500);
+			font-weight: 500;
+			font-family: var(--bs-body-font-family);
+		}
+
+		/* For Mozilla Firefox */
+		input::-moz-placeholder {
+			color: var(--bs-gray-500);
+			font-weight: 500;
+			font-family: var(--bs-body-font-family);
+		}
+
+		/* For Internet Explorer 10+ */
+		input:-ms-input-placeholder {
+			color: var(--bs-gray-500);
+			font-weight: 500;
+			font-family: var(--bs-body-font-family);
+		}
+
+		/* For older Edge */
+		input::-ms-input-placeholder {
+			color: var(--bs-gray-500);
+			font-weight: 500;
+			font-family: var(--bs-body-font-family);
+		}
+	}
+}

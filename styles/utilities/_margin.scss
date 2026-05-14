@@ -1,0 +1,34 @@
+// Define the maximum margin value
+$max-margin-value: 50;
+
+// Mixin to generate utility classes with !important
+@mixin generate-utilities($property, $class-prefix, $values) {
+	@each $key, $value in $values {
+		.#{$class-prefix}-#{$key} {
+			#{$property}: $value !important;
+		}
+	}
+}
+
+// Create a map for margin values
+$margin-values: ();
+@for $i from 1 through $max-margin-value {
+	$margin-values: map-merge(
+		$margin-values,
+		(
+			$i: #{$i}px,
+		)
+	);
+}
+
+// Generate margin-top utility classes with !important
+@include generate-utilities(margin-top, 'margin-top', $margin-values);
+
+// Generate margin-bottom utility classes with !important
+@include generate-utilities(margin-bottom, 'margin-bottom', $margin-values);
+
+// Generate margin-left utility classes with !important
+@include generate-utilities(margin-left, 'margin-left', $margin-values);
+
+// Generate margin-right utility classes with !important
+@include generate-utilities(margin-right, 'margin-right', $margin-values);

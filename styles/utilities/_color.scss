@@ -1,0 +1,56 @@
+// // Mixin to generate utility classes
+// @mixin generate-utilities($property, $class-prefix, $values) {
+// 	@each $key, $value in $values {
+// 		.#{$class-prefix}-#{$key} {
+// 			#{$property}: $value !important;
+// 		}
+// 	}
+// }
+
+// /*
+// GRAY COLOR 
+// */
+
+// // Generate text color utilities
+// @include generate-utilities(color, 'text-gray', $grays);
+
+// // Generate background color utilities
+// @include generate-utilities(background-color, 'bg-gray', $grays);
+
+
+// @include generate-utilities(color, 'text-blue', $blues);
+// @include generate-utilities(background-color, 'bg-blue', $blues);
+
+
+// /*
+// LIGHT COLOR 
+// */
+
+// // Mixin to generate utility classes
+// @mixin generate-light-color($property, $class-prefix, $values) {
+// 	@each $key, $value in $values {
+// 		.#{$class-prefix}-#{$key} {
+// 			#{$property}: $value !important;
+// 		}
+// 	}
+// }
+
+// // Generate text color utilities
+// @include generate-light-color(color, 'text-light', $lights);
+
+// // Generate background color utilities
+// @include generate-light-color(background-color, 'bg-light', $lights);
+
+
+// @mixin generate-border-utilities($class-prefix, $values) {
+// 	@each $key, $value in $values {
+// 		.#{$class-prefix}-#{$key} {
+// 			border: 1px solid #{$value} !important;
+// 		}
+// 	}
+// }
+
+
+// @include generate-border-utilities('border-gray', $grays);
+// @include generate-border-utilities('border-light', $lights);
+// @include generate-border-utilities('border', $theme-colors);

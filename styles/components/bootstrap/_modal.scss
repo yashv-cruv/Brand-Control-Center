@@ -1,0 +1,30 @@
+//
+//	Modal
+//
+
+.modal-content {
+	@include dark-mode {
+		background-color: $dark-modal-content-bg;
+	}
+}
+
+.modal {
+	&-backdrop {
+		@include backdrop-filter-blur($modal-backdrop--blur);
+
+		background-color: rgba($modal-backdrop-bg, $modal-backdrop-opacity);
+
+		&.show {
+			opacity: 1;
+		}
+	}
+}
+
+.doc-sign-modal {
+	.modal-dialog {
+		max-width: 1065px;
+	}
+	.modal-content {
+		height: calc(100vh - 100px);
+	}
+}

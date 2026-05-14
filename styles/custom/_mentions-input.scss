@@ -1,0 +1,97 @@
+.mentions-input {
+	.mentions__input {
+		&__control {
+			min-height: 100px;
+			::-webkit-scrollbar {
+				width: 4px !important;
+				height: 5px !important;
+			}
+		}
+
+		&__input,
+		textarea {
+			@extend .form-control;
+			color: var(--bs-gray-900) !important;
+			background-color: var(--bs-gray-100) !important;
+			overflow-y: auto !important;
+		}
+
+		// &__highlighter {
+		// 	position: absolute;
+		// 	inset: 0;
+		// 	z-index: 1;
+		// 	pointer-events: none;
+
+		// 	.mentions__mention {
+		// 		color: #007bff !important; /* Mention text color */
+		// 		font-weight: bold;
+		// 	}
+		// }
+
+		&__suggestions {
+			display: flex;
+			align-items: center;
+			border-radius: 12px;
+			border: 1px solid rgba(222, 226, 230, 0.5);
+			background: #fff;
+			box-shadow: 0 20.8px 39px rgba(0, 0, 0, 0.1);
+			flex-shrink: 0;
+			top: 12px !important;
+
+			::-webkit-scrollbar {
+				width: 2px !important;
+				height: 5px !important;
+			}
+
+			&__list {
+				padding: 8px !important;
+				min-width: 158px !important;
+				max-height: 144px !important;
+				overflow-y: auto !important;
+			}
+
+			&__item {
+				display: flex;
+				padding: 4px 8px;
+
+				&:hover,
+				&--focused {
+					background-color: #f0effb;
+					color: #6c5dd3;
+					border-radius: 6px;
+				}
+
+				&[aria-selected='true'] {
+					background-color: #f0effb;
+					color: #6c5dd3;
+					border-radius: 6px;
+				}
+
+				&__display {
+					display: flex;
+					align-items: center;
+					gap: 8px;
+				}
+			}
+		}
+	}
+
+	.mentions__input.input-error {
+		&__input,
+		textarea {
+			@extend .form-control;
+			border-color: var(--bs-form-invalid-border-color) !important;
+			&:focus {
+				box-shadow: 0 0 0 0.25rem rgba(var(--bs-danger-rgb), 0.25) !important;
+			}
+		}
+	}
+}
+
+// .mentions__input__highlighter {
+// 	padding-top: 7px;
+
+// 	.mentions__mention {
+// 		color: #007bff; /* Custom mention text color */
+// 	}
+// }

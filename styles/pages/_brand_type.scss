@@ -1,0 +1,71 @@
+.category {
+	&-box {
+		padding: 28px 30px;
+		border-radius: 12px;
+		width: 280px;
+		cursor: pointer;
+		border-radius: 12px;
+		box-shadow: 0px 4px 20px 0px rgba(63, 63, 63, 0.1);
+		border: 1px solid transparent;
+		display: flex;
+		gap: 16px;
+		align-items: center;
+		font-weight: 500;
+
+		&.active {
+			border: 1px solid var(--bs-primary);
+			background-color: var(--bs-blue-200);
+		}
+		.form-check {
+			padding: 0px 0px;
+			&-input {
+				opacity: 0;
+			}
+		}
+		.form-check-label {
+			cursor: pointer;
+		}
+	}
+}
+.traffic-box {
+	border-radius: 12px;
+	max-width: 210px;
+	box-shadow: 0px 4px 20px 0px rgba(63, 63, 63, 0.1);
+	padding-left: 16px;
+	border: 1px solid transparent;
+	cursor: pointer;
+
+	&.active {
+		border: 1px solid var(--bs-primary);
+		background-color: var(--bs-blue-200);
+	}
+	.form-check {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		cursor: pointer;
+	}
+	.form-check-input {
+		margin-top: 0;
+	}
+	.form-check-label {
+		display: flex;
+		align-items: center;
+		height: 54px;
+		width: 140px;
+		color: var(--bs-gray-900);
+		font-weight: 500;
+		cursor: pointer;
+	}
+	/* SDK Integration radio box */
+	&.sdk {
+		max-width: 100%;
+		width: 100%;
+		background: var(--bs-gray-100);
+		box-shadow: none;
+		.form-check-label {
+			height: 61px;
+			width: 100%;
+		}
+	}
+}

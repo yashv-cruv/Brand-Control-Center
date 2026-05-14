@@ -1,0 +1,28 @@
+.consumer {
+	/* Remove spinner arrows for Chrome, Safari, Edge, and Opera */
+	input[type='number']::-webkit-outer-spin-button,
+	input[type='number']::-webkit-inner-spin-button {
+		-webkit-appearance: none;
+		margin: 0;
+	}
+
+	/* Remove spinner arrows for Firefox */
+	input[type='number'] {
+		-moz-appearance: textfield;
+	}
+}
+
+.eye-icon {
+	position: absolute;
+	right: 15px;
+	top: 30px;
+	&.notlabel {
+		top: 3px;
+	}
+}
+
+@media screen and (max-width: 576px) {
+	.eye-icon {
+		top: 33px;
+	}
+}

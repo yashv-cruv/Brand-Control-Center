@@ -1,0 +1,33 @@
+.react-file-uploader {
+	label {
+		border: none;
+		background-color: #d3dafe !important;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		padding: 10px 20px;
+		border-radius: 12px;
+		height: 56px;
+		width: 100%;
+		cursor: pointer;
+	}
+}
+
+.react-file-uploader-dashed {
+	label {
+		border: none;
+		border-width: 1px;
+		border-color: #4d69fa;
+		border-style: dashed;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		padding: 24px;
+		border-radius: 12px;
+		width: 100%;
+		cursor: pointer;
+	}
+}
+.react-file-uploader-dashed.doc-sign {
+	
+}

@@ -1,0 +1,19 @@
+.pagination {
+	.page-item {
+		&.disabled {
+			opacity: 0.5;
+		}
+		&.active {
+			.page-link {
+				background-color: var(--bs-primary);
+				color: var(--bs-white);
+			}
+		}
+		.page-link {
+			background-color: var(--bs-gray-100);
+			border: none;
+			color: var(--bs-gray-800);
+			font-weight: 500;
+		}
+	}
+}

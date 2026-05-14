@@ -1,0 +1,107 @@
+//
+// Custom
+//
+
+@use 'sass:map';
+@import 'otp-input';
+@import './mentions-input';
+@import './cloud-storage-pickers';
+@import './react-date-range';
+@import './__genai';
+
+.scroll-margin {
+	scroll-margin-top: map.get($header, height) + map.get($subheader, height) +
+		map.get($page, padding-y);
+}
+
+.sticky-top-size {
+	top: map.get($header, height) + map.get($subheader, height) + map.get($page, padding-y);
+}
+
+.border-transparent {
+	--#{$prefix}border-opacity: 0;
+}
+
+.scrollbar-hidden {
+	::-webkit-scrollbar {
+		display: none !important;
+		width: 0px !important;
+	}
+	-ms-overflow-style: none; /* Internet Explorer 10+ */
+	scrollbar-width: none;
+}
+
+.text-overflow-clamp-1 {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 1;
+}
+
+.text-overflow-clamp-2 {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+
+.text-overflow-clamp-3 {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 3;
+}
+
+.text-overflow-clamp-4 {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 4;
+}
+
+
+.form-label {
+		color: var(--bs-gray-800);
+}
+
+.cursor-default {
+	cursor: default !important;
+}
+
+.mantine-Popover-dropdown {
+	z-index: 1020 !important;
+	margin-top: 3px;
+}
+.mantine-Menu-dropdown {
+	z-index: 1021 !important;
+}
+
+// For disabling the Setting button in the Notification header
+.mantine-UnstyledButton-root.mantine-ActionIcon-root.mantine-1ruj4iy {
+	display: none;
+}
+
+.scheduler {
+	.accordion {
+		&-item {
+			margin-bottom: 15px;
+			border: 1px solid var(--bs-gray-300);
+			border-radius: 12px;
+		}
+		&-button {
+			background-color: transparent;
+		}
+	}
+	.form-check {
+		.form-check-label {
+			font-size: 14px;
+			font-weight: 500;
+			margin-top: 2px;
+			margin-left: 5px;
+		}
+	}
+}

@@ -1,0 +1,27 @@
+@mixin generate-size-utilities-with-px($property, $prefix, $min: 1, $max: 50) {
+  @for $i from $min through $max {
+    .#{$prefix}-#{$i}px {
+      #{$property}: #{$i}px !important;
+    }
+  }
+}
+
+// Height: .h-1px to .h-30px
+@include generate-size-utilities-with-px(height, 'h');
+
+// Width: .w-1px to .w-30px
+@include generate-size-utilities-with-px(width, 'w');
+
+ 
+@mixin generate-width-percentage-utilities($step: 5, $max: 100) {
+  $i: $step;
+  @while $i <= $max {
+    .w-#{$i} {
+      width: #{$i}#{'%'} !important;
+    }
+    $i: $i + $step;
+  }
+}
+
+// Width: .w-5, .w-10
+@include generate-width-percentage-utilities();

@@ -1,0 +1,143 @@
+[
+	{
+		"label": "Page",
+		"is_checked": true,
+		"is_disabled": true,
+		"is_visible": true,
+		"is_collapsed": false,
+		"permissions": [
+			{
+				"access_name": "community_page",
+				"label": "Community Page",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "group_page",
+				"label": "Group Page",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "home_page",
+				"label": "Home Page",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "search_page",
+				"label": "Search Page",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "product_detail_page",
+				"label": "Product Detail Page",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "post_sales_page",
+				"label": "Post Sales Page",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "blog_page",
+				"label": "Blog Page",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			}
+		]
+	},
+	{
+		"label": "Feed",
+		"is_checked": true,
+		"is_disabled": true,
+		"is_visible": true,
+		"is_collapsed": false,
+		"permissions": [
+			{
+				"access_name": "home_feed",
+				"label": "Home Feed",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "community_feed",
+				"label": "Community Feed",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "group_feed",
+				"label": "Group Feed",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			}
+		]
+	},
+	{
+		"label": "Platform",
+		"is_checked": true,
+		"is_disabled": true,
+		"is_visible": true,
+		"is_collapsed": false,
+		"permissions": [
+			{
+				"access_name": "web",
+				"label": "Web",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "app",
+				"label": "App",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			}
+		]
+	},
+	{
+		"label": "Environment",
+		"is_checked": true,
+		"is_disabled": true,
+		"is_visible": true,
+		"is_collapsed": false,
+		"permissions": [
+			{
+				"access_name": "desktop",
+				"label": "Desktop",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "mobile",
+				"label": "Mobile",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			},
+			{
+				"access_name": "digital_billboard",
+				"label": "Digital Billboard",
+				"is_checked": true,
+				"is_disabled": true,
+				"is_visible": true
+			}
+		]
+	}
+]

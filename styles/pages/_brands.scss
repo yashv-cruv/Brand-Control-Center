@@ -1,0 +1,42 @@
+/* choose brand component */
+.choose-brand {
+	&-wrap {
+		margin-bottom: 37px;
+		margin-top: 0px;
+		max-height: 330px;
+		overflow-y: auto;
+	}
+	&-card {
+		margin-bottom: 10px;
+		padding: 12px;
+		border-radius: 12px;
+		border: 1px solid $light-200;
+		box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.1);
+		cursor: pointer;
+
+		h6 {
+			color: var(--bs-gray-700);
+			margin-bottom: 4px;
+		}
+
+		p {
+			color: var(--bs-gray-700);
+			opacity: 0.8;
+		}
+	}
+	&-col {
+		gap: 12px;
+	}
+}
+
+.disable-tab {
+	button {
+		background-color: #fffaee;
+		pointer-events: none;
+	}
+}
+
+.is-disable-item {
+	opacity: 0.5;
+	pointer-events: none;
+}

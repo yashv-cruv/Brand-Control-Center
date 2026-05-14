@@ -1,0 +1,51 @@
+.settings {
+	.left-container {
+		max-width: 285px;
+		max-height: 100%;
+
+		.card {
+			overflow: auto;
+			height: calc(100vh - 112px);
+
+			p {
+				a {
+					text-decoration: none;
+					color: var(--bs-primary);
+					padding: 14px;
+					display: block;
+					font-weight: 600;
+					text-transform: capitalize;
+					background-color: #eef0ff;
+					border-radius: 12px;
+				}
+				&:hover {
+					a {
+						background-color: $light-200;
+						border-color: $light-200;
+						color: var(--bs-primary);
+					}
+				}
+				&.active {
+					a {
+						background-color: var(--bs-primary);
+						border-color: var(--bs-primary);
+						color: var(--bs-white);
+					}
+				}
+				&:last-child {
+					margin-bottom: 0;
+				}
+			}
+		}
+	}
+	.right-container {
+		width: calc(100% - 285px);
+		.card {
+			height: calc(100vh - 112px);
+		}
+	}
+
+	&-container {
+		max-width: 692px;
+	}
+}

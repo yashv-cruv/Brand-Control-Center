@@ -1,0 +1,100 @@
+[
+	{
+		"id": "d6c052fb-ffcd-4a93-9fba-129b23a2a33f",
+		"name": "Premium Plan",
+		"color": "#c8baf5",
+		"joining_date": "22/11/22",
+		"renewed_count": 15,
+		"earnings": 350,
+		"type": "pay_as_you_go"
+	},
+	{
+		"id": "f6605f73-8a51-4e5e-bb7b-e0131e8a0b87",
+		"name": "Standard Plan",
+		"color": "#28a99e",
+		"joining_date": "09/09/21",
+		"renewed_count": 8,
+		"earnings": 270,
+		"type": "recurring_payment",
+		"plan_price": 35,
+		"plan_frequency": "month"
+	},
+	{
+		"id": "d3d79212-b98e-4d96-b16a-8edcebc2a8da",
+		"name": "Basic Plan",
+		"color": "#7db7c9",
+		"joining_date": "01/02/22",
+		"renewed_count": 5,
+		"earnings": 450,
+		"type": "pay_as_you_go"
+	},
+	{
+		"id": "d98337e6-32ff-4b98-9d87-e5c9ad5bb340",
+		"name": "Enterprise Plan",
+		"color": "#dd2a2a",
+		"joining_date": "15/03/23",
+		"renewed_count": 19,
+		"earnings": 400,
+		"type": "recurring_payment",
+		"plan_price": 25,
+		"plan_frequency": "week"
+	},
+	{
+		"id": "aa6160a3-f416-40de-b8c5-7f22b75f87de",
+		"name": "Family Plan",
+		"color": "#fa7f57",
+		"joining_date": "26/07/23",
+		"renewed_count": 12,
+		"earnings": 320,
+		"type": "pay_as_you_go"
+	},
+	{
+		"id": "e682b3bc-d22f-4b2a-9875-d12ac5f3d019",
+		"name": "Business Plan",
+		"color": "#53bfad",
+		"joining_date": "11/10/21",
+		"renewed_count": 9,
+		"earnings": 180,
+		"type": "recurring_payment",
+		"plan_price": 15,
+		"plan_frequency": "year"
+	},
+	{
+		"id": "b8d9e8a1-20a7-4312-94a1-f035ff8e2422",
+		"name": "VIP Plan",
+		"color": "#8f59cc",
+		"joining_date": "05/01/23",
+		"renewed_count": 14,
+		"earnings": 420,
+		"type": "pay_as_you_go"
+	},
+	{
+		"id": "2d02017f-9d63-4a64-b742-4a2fdb47c1e4",
+		"name": "Student Plan",
+		"color": "#3091b7",
+		"joining_date": "03/11/21",
+		"renewed_count": 17,
+		"earnings": 310,
+		"type": "pay_as_you_go"
+	},
+	{
+		"id": "a3a2828c-28e0-4c70-8e4d-2fc7c2db8d45",
+		"name": "Starter Plan",
+		"color": "#2eaa7f",
+		"joining_date": "19/05/22",
+		"renewed_count": 10,
+		"earnings": 220,
+		"type": "recurring_payment",
+		"plan_price": 50,
+		"plan_frequency": "month"
+	},
+	{
+		"id": "f22b4db3-9e56-4bba-b21a-f4b98e1da1b0",
+		"name": "Pro Plan",
+		"color": "#fe7637",
+		"joining_date": "27/02/23",
+		"renewed_count": 13,
+		"earnings": 370,
+		"type": "pay_as_you_go"
+	}
+]

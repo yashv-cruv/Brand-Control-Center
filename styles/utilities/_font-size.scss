@@ -1,0 +1,9 @@
+@mixin generate-font-size-utilities($prefix: 'fs', $min: 1, $max: 45) {
+  @for $i from $min through $max {
+    .#{$prefix}-#{$i}px {
+      font-size: #{$i}px !important;
+    }
+  }
+}
+
+@include generate-font-size-utilities(); // creates .fs-1px to .fs-45px

@@ -1,0 +1,25 @@
+// Define the maximum border-radius value
+$max-border-radius-value: 30;
+
+// Mixin to generate utility classes with !important
+@mixin generate-utilities($property, $class-prefix, $values) {
+	@each $key, $value in $values {
+		.#{$class-prefix}-#{$key} {
+			#{$property}: $value !important;
+		}
+	}
+}
+
+// Create a map for border-radius values
+$border-radius-values: ();
+@for $i from 1 through $max-border-radius-value {
+	$border-radius-values: map-merge(
+		$border-radius-values,
+		(
+			$i: #{$i}px,
+		)
+	);
+}
+
+// Generate border-radius utility classes with !important
+@include generate-utilities(border-radius, 'border-radius', $border-radius-values);

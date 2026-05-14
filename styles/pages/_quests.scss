@@ -1,0 +1,9 @@
+.hideArrows {
+	-moz-appearance: textfield; // Hides arrows in Firefox
+
+	&::-webkit-inner-spin-button,
+	&::-webkit-outer-spin-button {
+		-webkit-appearance: none;
+		margin: 0;
+	}
+}

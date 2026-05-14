@@ -1,0 +1,10 @@
+.sdk-tabs {
+	button {
+		border: none;
+		border-bottom: 4px solid transparent;
+		&.active {
+			border: none;
+			border-bottom: 4px solid var(--bs-primary);
+		}
+	}
+}

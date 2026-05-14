@@ -1,0 +1,14 @@
+.button-tabs {
+	.btn {
+		&:hover {
+			background-color: $light-200;
+			border-color: $light-200;
+			color: var(--bs-primary);
+		}
+		&.active {
+			background-color: var(--bs-primary);
+			border-color: var(--bs-primary);
+			color: var(--bs-white);
+		}
+	}
+}

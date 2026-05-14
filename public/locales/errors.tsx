@@ -1,0 +1,23 @@
+export const errorMessages: {[key: string] : string} = {
+    "1001": "An account with this email already exists, please log in to the account",
+    "1002": "This subdomain has already been registered on our platform. Please use another one.",
+    "1003": "Oops, something went wrong",
+    "1004": "No message needed",
+    "1005": "Invalid email address/password.",
+    "1006": "No message needed",
+    "1007": "Oops, something went wrong",
+    "1008": "No message needed",
+    "1009": "This link has been used and the email is verified already",
+    "1010": "Invalid email address/password.",
+    "1011": "Oops, something went wrong",
+    "1012": "This domain has already been registered as whitelabelled domain on our platform. Please use another one.",
+    "1013": "Agreement is already sent to your mail please check that",
+    "1014": "It seems there was an issue with the information provided. Please review and try again.",
+    "1015": "Agreement is already sent to your mail please check that",
+    "1016": "Agreement not yet generated for this brand. Please provide details to continue.",
+    "1017": "Oops! Something went wrong. Please try again later",
+    "1018": "Oops! Something went wrong. Please try again later", 
+    "1019": "Try with a different username",
+    "5258": "Brand already claimed",
+    "server": "We couldn't complete your request. Please try again."
+};

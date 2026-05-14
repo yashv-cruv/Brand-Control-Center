@@ -1,0 +1,18 @@
+.rnc__notification-container--top-right {
+	.rnc__notification-close-mark {
+		background-color: transparent;
+		&::after {
+			position: absolute;
+			top: 0;
+			bottom: 0;
+			left: 0;
+			color: var(--bs-white);
+			background: url(../../assets/icons/close-black.svg);
+			content: '';
+			height: 19px;
+			width: 19px;
+			background-size: contain;
+			transform: inherit;
+		}
+	}
+}

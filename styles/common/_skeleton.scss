@@ -1,0 +1,53 @@
+/* Skeleton.css */
+.skeleton {
+	background-color: #e7e7e7;
+	border-radius: 8px;
+	margin-bottom: 10px;
+	position: relative;
+	overflow: hidden;
+}
+
+.skeleton::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: -150px;
+	height: 100%;
+	width: 100%;
+	background: linear-gradient(to right, #e0e0e0 0%, #f0f0f0 50%, #e0e0e0 100%);
+	animation: loading 1.2s infinite;
+}
+
+@keyframes loading {
+	0% {
+		left: -150px;
+	}
+	50% {
+		left: 100%;
+	}
+	100% {
+		left: 100%;
+	}
+}
+
+/* Specific shapes for skeletons */
+.skeleton.text {
+	height: 20px;
+	width: 100%;
+}
+
+.skeleton.avatar {
+	height: 50px;
+	width: 50px;
+	border-radius: 50%;
+}
+
+.skeleton.thumbnail {
+	height: 105px;
+	width: 100%;
+}
+
+.skeleton.box {
+	height: 85%;
+	width: 18.3%;
+}

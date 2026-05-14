@@ -1,0 +1,68 @@
+.reorder-communities {
+	.left {
+		&-scrollable {
+			height: calc(100vh - 224px);
+			overflow-y: auto;
+		}
+	}
+
+	.right {
+		&-scrollable {
+			height: calc(100vh - 262px);
+			overflow-y: auto;
+		}
+	}
+}
+
+// * Change icon color on hover which are not pinned for communities
+.pin-button {
+	&:hover {
+		.btn-icon {
+			color: $info;
+		}
+	}
+}
+
+// * Community create success in drawer view
+.communtiy-create-success {
+	&-card {
+		max-width: 380px;
+		max-height: 251px;
+	}
+
+	&-banner {
+		border-top-left-radius: 12px;
+		border-top-right-radius: 12px;
+		object-fit: cover;
+	}
+
+	&-community-img {
+		position: absolute;
+		border-radius: 50%;
+		object-fit: fill;
+		left: 16px;
+		top: 48px;
+	}
+}
+
+// * Only for Community > About > Links button
+.community-about {
+	.link-button-hover {
+		min-width: 36px;
+		min-width: 36px;
+		.svg-icon {
+			--bs-text-opacity: 1;
+			color: rgba(0, 0, 0, 0.5) !important;
+		}
+
+		&:hover {
+			.svg-icon {
+				color: var(--bs-primary) !important;
+			}
+
+			color: var(--bs-primary);
+			background-color: var(--bs-blue-200);
+			border-color: var(--bs-blue-200);
+		}
+	}
+}
